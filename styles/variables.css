@@ -1,0 +1,42 @@
+:root {
+  /* ===== Color tokens ===== */
+  --ink: #1C1410;         /* deep espresso-black, primary background */
+  --ink-2: #241C16;       /* slightly lighter panel on ink */
+  --ink-3: #322619;       /* card / border on ink */
+  --cream: #F6EFE2;       /* warm off-white, primary text on ink & light bg */
+  --cream-dim: #C9BEAB;   /* secondary text on ink */
+  --marigold: #E8A33D;    /* turmeric / marigold flower, primary accent */
+  --gold: #F5B942;
+  --marigold-dim: #ad7a2c;
+  --chili: #B33A2E;       /* deep chili red, secondary accent */
+  --leaf: #5C7A4A;        /* curry leaf green, veg marker / tertiary accent */
+  --paper: #FBF7EF;       /* light section background */
+  --paper-2: #F1E9D8;     /* light card background */
+  --text-dark: #241C16;   /* body text on light backgrounds */
+  --text-dim: #6b6055;    /* secondary text on light backgrounds */
+
+  /* ===== Typography ===== */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', -apple-system, sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  --transition: 0.35s ease;
+
+  /* ===== Layout ===== */
+  --max-width: 1180px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 28px;
+
+  /* ===== Motion ===== */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.10s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

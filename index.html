@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tandoor & Thali — Contemporary Indian Kitchen</title>
+<meta name="description" content="Tandoor & Thali — a modern Indian restaurant. Browse our menu, view our story, and reserve a table.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles/variables.css">
+<link rel="stylesheet" href="styles/global.css">
+<link rel="stylesheet" href="components/navbar.css">
+<link rel="stylesheet" href="components/hero.css">
+<link rel="stylesheet" href="components/menu.css">
+<link rel="stylesheet" href="components/restaurant.css">
+<link rel="stylesheet" href="components/reservation.css">
+<link rel="stylesheet" href="components/contact.css">
+<link rel="stylesheet" href="components/footer.css">
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#home" class="navbar__logo">
+      <span class="navbar__logo-mark">&#9737;</span>
+      <span class="navbar__logo-text">Tandoor <em>&amp;</em> Thali</span>
+    </a>
+    <nav class="navbar__links" id="navLinks">
+      <a href="#home" class="navbar__link active-link">Home</a>
+      <a href="#menu" class="navbar__link">Menu</a>
+      <a href="#about" class="navbar__link">Our Story</a>
+      <a href="#gallery" class="navbar__link">Gallery</a>
+      <a href="#reserve" class="navbar__link">Reserve</a>
+      <a href="#contact" class="navbar__link">Contact</a>
+    </nav>
+    <a href="#reserve" class="navbar__cta">Book a Table</a>
+    <button class="navbar__burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__floating-icons">
+    <span class="floating-icon">🌶️</span>
+    <span class="floating-icon">🌿</span>
+    <span class="floating-icon">🥖</span>
+    <span class="floating-icon">🧅</span>
+    <span class="floating-icon">🌱</span>
+  </div>
+
+  <div class="hero__overlay"></div>
+  <div class="hero__container">
+    <div class="hero__left">
+      <div class="hero__badge">
+        <p class="hero__badge-stars">⭐⭐⭐⭐⭐</p>
+        <p class="hero__badge-text">Award Winning Restaurant</p>
+        <span class="hero__badge-since">Since 1998</span>
+      </div>
+
+      <div class="hero__heading">
+        <h1 class="hero__title">The Tandoor is <span class="hero__highlight">Fresh.</span></h1>
+        <h1 class="hero__title">The Thali is <span class="hero__highlight">Delicious.</span></h1>
+      </div>
+
+      <p class="hero__subtitle">Hand-ground masalas, clay-oven bread, and seasonal dishes prepared with authentic Indian flavours.</p>
+
+      <div class="hero__actions">
+        <a href="#menu" class="btn btn-primary">Order Now</a>
+        <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+      </div>
+    </div>
+
+    <div class="hero__right">
+      <div class="hero__food-card">
+        <div class="hero__food-glow"></div>
+        <img class="hero__food-image" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=80" alt="Premium restaurant dining experience">
+        <div class="hero__review-mini">
+          <p class="review-mini__stars">⭐⭐⭐⭐⭐</p>
+          <p class="review-mini__text">"Best restaurant in town."</p>
+          <p class="review-mini__author">— Rahul Sharma</p>
+        </div>
+      </div>
+      <div class="hero__premium-panel">
+        <div class="panel__header">
+          <span class="panel__tag">Chef's Selection</span>
+          <span class="panel__badge">Premium</span>
+        </div>
+        <p class="panel__text">Experience our exclusive tasting menu with saffron-infused curries, slow-roasted lamb, and handcrafted desserts.</p>
+        <div class="panel__highlights">
+          <div><strong>5</strong> signature dishes</div>
+          <div><strong>2</strong> hours dining</div>
+          <div><strong>24/7</strong> private bookings</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__stats-cards">
+    <article class="stat-card">
+      <span class="stat-icon">⭐</span>
+      <div><p class="stat-number">4.9</p><p class="stat-label">Rating</p></div>
+    </article>
+    <article class="stat-card">
+      <span class="stat-icon">👨‍🍳</span>
+      <div><p class="stat-number">150+</p><p class="stat-label">Traditional Recipes</p></div>
+    </article>
+    <article class="stat-card">
+      <span class="stat-icon">🌿</span>
+      <div><p class="stat-number">100%</p><p class="stat-label">Fresh Ingredients</p></div>
+    </article>
+    <article class="stat-card">
+      <span class="stat-icon">👥</span>
+      <div><p class="stat-number">12K+</p><p class="stat-label">Happy Customers</p></div>
+    </article>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="mouse"><span class="mouse-dot"></span></div>
+    Scroll Down
+  </div>
+</section>
+
+<!-- Spice rail divider -->
+<div class="spice-rail" aria-hidden="true">
+  <div class="spice-rail__track">
+    <span>ELAICHI</span><span>&middot;</span><span>JEERA</span><span>&middot;</span><span>HALDI</span><span>&middot;</span>
+    <span>METHI</span><span>&middot;</span><span>KESAR</span><span>&middot;</span><span>DHANIA</span><span>&middot;</span>
+    <span>ELAICHI</span><span>&middot;</span><span>JEERA</span><span>&middot;</span><span>HALDI</span><span>&middot;</span>
+    <span>METHI</span><span>&middot;</span><span>KESAR</span><span>&middot;</span><span>DHANIA</span><span>&middot;</span>
+  </div>
+</div>
+
+<!-- ============ MENU ============ -->
+<section class="menu" id="menu">
+  <div class="section-head">
+    <p class="section-head__eyebrow">02 &mdash; The Menu</p>
+    <h2 class="section-head__title">Three courses, one table</h2>
+  </div>
+
+  <div class="menu__tabs" role="tablist">
+    <button class="menu__tab active-tab" data-target="starters" role="tab" aria-selected="true">Starters</button>
+    <button class="menu__tab" data-target="mainCourse" role="tab" aria-selected="false">Main Course</button>
+    <button class="menu__tab" data-target="desserts" role="tab" aria-selected="false">Desserts</button>
+  </div>
+
+  <div class="menu__grid" id="menuGrid"></div>
+</section>
+
+<!-- ============ RESTAURANT / ABOUT ============ -->
+<section class="restaurant" id="about">
+  <div class="restaurant__image">
+    <div class="restaurant__image-frame">
+      <img src="https://i.pinimg.com/originals/46/32/43/463243e9ee86506a083cde2c726a52f4.webp" alt="Tandoor dish - clay oven delicacies" class="restaurant__dish-image">
+    </div>
+  </div>
+  <div class="restaurant__content">
+    <p class="section-head__eyebrow">03 &mdash; Our Story</p>
+    <h2 class="section-head__title">A kitchen built around one clay oven</h2>
+    <p class="restaurant__text">
+      Tandoor &amp; Thali started as a single tandoor oven and a family recipe book. Ten years later,
+      the oven is still the heart of the kitchen &mdash; everything from the bread to the smoked
+      vegetables passes through it. We buy whole spices weekly and grind them in-house, because a
+      masala loses its voice after a month on the shelf.
+    </p>
+    <div class="restaurant__hours">
+      <div class="restaurant__hours-row"><span>Mon &ndash; Thu</span><span>12:00 &ndash; 22:30</span></div>
+      <div class="restaurant__hours-row"><span>Fri &ndash; Sat</span><span>12:00 &ndash; 23:30</span></div>
+      <div class="restaurant__hours-row"><span>Sunday</span><span>13:00 &ndash; 22:00</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVATION ============ -->
+<section class="reservation" id="reserve">
+  <div class="reservation__shine" aria-hidden="true"></div>
+  <div class="reservation__sparkles" aria-hidden="true"></div>
+  <div class="reservation__inner">
+    <div class="reservation__intro">
+      <span class="reservation__eyebrow">04 &mdash; Reserve</span>
+      <div class="reservation__headline-wrap">
+        <span class="reservation__line"></span>
+        <div class="reservation__title-block">
+          <span class="reservation__badge">🍴</span>
+          <h2 class="reservation__title">Reserve Your Table</h2>
+        </div>
+        <span class="reservation__line"></span>
+      </div>
+      <p class="reservation__subtitle">Book your dining experience in just a few clicks.</p>
+    </div>
+
+    <div class="reservation__card" id="reservationCard">
+      <form class="reservation__form" id="reservationForm" novalidate>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fullName">Full Name</label>
+            <div class="field-input">
+              <span class="field-icon">👤</span>
+              <input type="text" id="fullName" name="fullName" placeholder="Ananya Sharma" required>
+            </div>
+            <span class="form-error" id="err-fullName"></span>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <div class="field-input">
+              <span class="field-icon">✉️</span>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <span class="form-error" id="err-email"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="phone">Phone Number</label>
+            <div class="field-input">
+              <span class="field-icon">📞</span>
+              <input type="tel" id="phone" name="phone" placeholder="98765 43210" required>
+            </div>
+            <span class="form-error" id="err-phone"></span>
+          </div>
+          <div class="form-field">
+            <label for="guests">Number of Guests</label>
+            <div class="field-input">
+              <span class="field-icon">👥</span>
+              <select id="guests" name="guests" required>
+                <option value="" disabled selected hidden>Select</option>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+                <option>5</option>
+                <option>6</option>
+                <option>7+</option>
+              </select>
+            </div>
+            <span class="form-error" id="err-guests"></span>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="date">Date</label>
+            <div class="field-input">
+              <span class="field-icon">📅</span>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <span class="form-error" id="err-date"></span>
+          </div>
+          <div class="form-field">
+            <label for="time">Time</label>
+            <div class="field-input">
+              <span class="field-icon">⏰</span>
+              <input type="time" id="time" name="time" required>
+            </div>
+            <span class="form-error" id="err-time"></span>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="requests">Special Requests <em>(optional)</em></label>
+          <div class="field-input field-input--textarea">
+            <span class="field-icon">✍️</span>
+            <textarea id="requests" name="requests" rows="4" placeholder="Window seat, birthday cake, allergies..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn--primary reservation__submit">Reserve Table</button>
+        <p class="reservation__confirm" id="reservationConfirm" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="section-head">
+    <p class="section-head__eyebrow">05 &mdash; Find Us</p>
+    <h2 class="section-head__title">Come hungry</h2>
+  </div>
+
+  <div class="contact__grid">
+    <div class="contact__card">
+      <span class="contact__icon">📍</span>
+      <h3>Address</h3>
+      <p>14 Marigold Lane, Banjara Hills<br>Hyderabad, Telangana 500034</p>
+    </div>
+    <div class="contact__card">
+      <span class="contact__icon">📞</span>
+      <h3>Phone</h3>
+      <p><a href="tel:+914012345678">+91 40 1234 5678</a></p>
+    </div>
+    <div class="contact__card">
+      <span class="contact__icon">📧</span>
+      <h3>Email</h3>
+      <p><a href="mailto:hello@tandoorthali.example">hello@tandoorthali.example</a></p>
+    </div>
+    <div class="contact__card">
+      <span class="contact__icon">🕒</span>
+      <h3>Hours</h3>
+      <p>Mon&ndash;Sat: 12&ndash;11 pm<br>Sun: 1&ndash;10 pm</p>
+    </div>
+  </div>
+
+  <div class="contact__map">
+    <iframe
+      title="Restaurant location map"
+      src="https://www.google.com/maps?q=Banjara+Hills+Hyderabad&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <span class="navbar__logo-mark">&#9737;</span>
+      <span class="navbar__logo-text">Tandoor <em>&amp;</em> Thali</span>
+      <p>Slow spice, fast fire &mdash; every day since 2014.</p>
+    </div>
+    <div class="footer__links">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">Our Story</a>
+      <a href="#reserve">Reserve</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer__social">
+      <h4>Follow</h4>
+      <div class="footer__social-icons">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="X">X</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>&copy; <span id="year"></span> Tandoor &amp; Thali. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+
+<script src="data/menu.js"></script>
+<script src="components/menu.js"></script>
+<script src="js/navbar.js"></script>
+<script src="js/reservation.js"></script>
+<script src="js/scrollTop.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
